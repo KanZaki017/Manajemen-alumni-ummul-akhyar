@@ -583,7 +583,7 @@
             cursor: pointer;
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 12px;
             border: none;
             transition: all 0.2s;
         }
@@ -1920,7 +1920,7 @@
                 Batal
             </button>
             <button type="button" class="btn-modal-action btn-danger-action" id="btnDownloadConfirm">
-                <i class="bi bi-download"></i> Download Sekarang
+                <i class="bi bi-download"></i> Download
             </button>
         </div>
     </div>

@@ -543,7 +543,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
+            gap: 12px;
             border: none;
         }
 
@@ -1208,7 +1208,7 @@
                         Batal
                     </button>
                     <button type="submit" class="btn-modal-action btn-primary-action" id="btnSubmitAdd" style="background:#091e99; color:white; border:none; padding:10px 20px; border-radius:10px; font-weight:600; cursor:pointer;">
-                        <i class="bi bi-floppy-fill"></i> Simpan Data
+                        <i class="bi bi-floppy-fill"></i> Simpan
                     </button>
                 </div>
                 
@@ -1223,7 +1223,7 @@
                         Batal
                     </button>
                     <button type="submit" class="btn-modal-action btn-primary-action" id="btnSubmitEdit" style="background:#091e99; color:white; border:none; padding:10px 20px; border-radius:10px; font-weight:600; cursor:pointer;">
-                        <i class="bi bi-floppy-fill"></i> Simpan Perubahan
+                        <i class="bi bi-floppy-fill"></i> Simpan
                     </button>
                 </div>
             </form>
