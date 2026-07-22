@@ -907,7 +907,7 @@
                             <input type="date" name="tanggal_lahir" id="form_tanggal_lahir" class="form-control">
                         </div>
                         <div class="form-group full-width">
-                            <label>Alamat Siswa</label>
+                            <label>Alamat</label>
                             <textarea name="alamat" id="form_alamat" class="form-control" rows="2"></textarea>
                         </div>
                         <div class="form-group">
