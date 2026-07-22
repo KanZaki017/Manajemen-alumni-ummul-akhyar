@@ -1889,8 +1889,8 @@
 <!-- Modal Preview Excel -->
 <div class="preview-modal-backdrop" id="previewModalBackdrop">
     <div class="preview-modal-container" style="width:90%; max-width: 1200px; max-height: 90vh; display:flex; flex-direction:column; background:#fff; border-radius:12px; overflow:hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.2);">
-        <div class="preview-modal-header" style="padding:24px; border-bottom:1px solid #ddd; display:flex; justify-content:center; align-items:center; background:#f8fafc;">
-            <h5 id="previewModalTitle" style="margin:0; font-weight:750; font-size: 20px; color:#1a1a1a; text-align:center;">Data Alumni</h5>
+        <div class="preview-modal-header" style="padding:24px; border-bottom:1px solid #ddd; display:flex; justify-content:center; align-items:center; background: linear-gradient(135deg, #091e99 0%, #b71c1c 100%);">
+            <h5 id="previewModalTitle" style="margin:0; font-weight:750; font-size: 20px; color:#fff; text-align:center;">Data Alumni</h5>
         </div>
         
         <div class="preview-modal-body" style="padding:20px; overflow:auto; flex:1; position:relative; background:#fff;">
@@ -1919,7 +1919,7 @@
             <button type="button" class="btn-modal-action btn-secondary-action" onclick="closePreviewModal()">
                 Batal
             </button>
-            <button type="button" class="btn-modal-action btn-danger-action" id="btnDownloadConfirm">
+            <button type="button" class="btn-modal-action btn-primary-action" id="btnDownloadConfirm">
                 <i class="bi bi-download"></i> Download
             </button>
         </div>
