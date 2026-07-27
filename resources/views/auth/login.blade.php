@@ -106,29 +106,26 @@
         }
 
         .form-control-custom {
-            background-color: transparent !important;
-            border: none !important;
-            border-bottom: 2px solid #E2E8F0 !important;
-            border-radius: 0 !important;
-            padding: 0.75rem 0 !important;
+            background-color: #f8fafc !important;
+            border: 1.5px solid #e2e8f0 !important;
+            border-radius: 12px !important;
+            padding: 14px 20px !important;
             font-size: 1rem !important;
             color: #2D3748 !important;
-            box-shadow: none !important;
-            transition: border-color 0.25s ease !important;
             width: 100%;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
         }
 
         .form-control-custom:focus {
-            background-color: transparent !important;
+            background-color: #ffffff !important;
             outline: none !important;
-            box-shadow: none !important;
-            border-bottom: 2px solid var(--gradient-end) !important;
+            border-color: #091e99 !important;
+            box-shadow: 0 0 0 3px rgba(9, 30, 153, 0.15) !important;
         }
 
         /* Error States */
         .form-control-custom.is-invalid {
-            border-bottom: 2px solid #E53E3E !important;
-            box-shadow: none !important;
+            border-color: #E53E3E !important;
         }
 
         /* Buttons */
