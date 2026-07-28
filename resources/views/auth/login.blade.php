@@ -280,6 +280,7 @@
             width: 90%;
             max-width: 600px;
             height: auto;
+            transition: opacity 0.3s ease;
             object-fit: contain;
             transform: none;
             margin: 0;
@@ -676,6 +677,14 @@
                 if(guideOverlay) guideOverlay.classList.add('show');
                 btnPanduan.setAttribute('aria-expanded', 'true');
                 guidePopover.focus();
+                
+                if (window.innerWidth >= 992) {
+                    const illustrasiEl = document.querySelector('.floating-illustration');
+                    if (illustrasiEl) {
+                        illustrasiEl.style.opacity = '0';
+                        illustrasiEl.style.pointerEvents = 'none';
+                    }
+                }
             }
 
             function closePopover() {
@@ -683,6 +692,14 @@
                 if(guideOverlay) guideOverlay.classList.remove('show');
                 btnPanduan.setAttribute('aria-expanded', 'false');
                 btnPanduan.focus();
+                
+                if (window.innerWidth >= 992) {
+                    const illustrasiEl = document.querySelector('.floating-illustration');
+                    if (illustrasiEl) {
+                        illustrasiEl.style.opacity = '1';
+                        illustrasiEl.style.pointerEvents = 'auto';
+                    }
+                }
             }
 
             if(guideOverlay) {
