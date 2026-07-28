@@ -107,20 +107,21 @@
 
         .form-control-custom {
             background-color: #f8fafc !important;
-            border: 1.5px solid #e2e8f0 !important;
+            border: none !important;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
             border-radius: 12px !important;
             padding: 14px 20px !important;
             font-size: 1rem !important;
             color: #2D3748 !important;
             width: 100%;
-            transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+            transition: box-shadow 0.2s ease !important;
         }
 
         .form-control-custom:focus {
             background-color: #ffffff !important;
             outline: none !important;
-            border-color: #091e99 !important;
-            box-shadow: 0 0 0 3px rgba(9, 30, 153, 0.15) !important;
+            border: none !important;
+            box-shadow: 0 4px 12px rgba(9, 30, 153, 0.15) !important;
         }
 
         /* Error States */
